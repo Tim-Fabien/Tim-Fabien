@@ -1,84 +1,56 @@
-# 👋 Hi, I'm Tim-Fabien
+# Tim-Fabien Pohlmann
 
-**Data & AI Leader | Data Platforms, Governance & Applied AI**
+**Data & AI Leader | Customer Economics · Data Products · Platform Strategy**
 
-I build the structures that turn data and AI from isolated initiatives into capabilities organizations can actually scale.
+## Build the data foundation behind profitable growth.
 
-Over 15+ years, I've worked across consumer tech, marketplaces and enterprise environments — connecting business priorities, data platforms, governance and delivery.
+I help management teams answer commercially consequential questions and build the data products, platforms and controls that make those answers dependable.
 
-My focus today is the intersection of **data engineering, platform strategy, AI enablement and organizational design**.
+- **Where does the next invested euro create value?** Customer lifetime value, contribution margin, acquisition costs, payback, retention and incremental impact.
+- **Can Finance, Marketing and Product act on the same numbers?** Metric definitions, reconciliation, data quality, ownership and data contracts.
+- **Can we trust an AI system to support the decision?** Governed access, evaluation, exception handling and human approval.
+- **What should we build, improve or stop?** Business-led platform choices, delivery priorities and the operating model.
 
----
+My starting point is the business decision, not a particular tool.
 
-## What I work on
+## Research & working demonstrations
 
-- **Data & AI Platforms** → Snowflake, cloud data platforms, self-service and reusable data products
-- **Data Governance** → ownership models, data contracts, stewardship, metadata and decision rights
-- **Analytics Engineering** → dbt, dimensional modeling, testing and reliable delivery pipelines
-- **Applied AI** → LLM-enabled analytics, agents, RAG and AI-ready data foundations
-- **Marketing & Customer Data** → attribution, experimentation, CRM, CLV and personalization
+### [Bad Week Check: Can your acquisition portfolio absorb a joint CAC spike?](https://github.com/Tim-Fabien/cac-stress-test)
 
----
+Diversifying acquisition spend across channels does not necessarily diversify risk. The example uses simulated data to show why channels with similar overall correlation can behave very differently in their worst weeks. It connects a statistical model to a concrete budget-reserve decision.
 
-## Selected Work
+- [Research note for the CMO (PDF)](https://github.com/Tim-Fabien/cac-stress-test/blob/main/PMC-Research-Note-Joint-CAC-Spikes.pdf)
+- [Browser demo source](https://github.com/Tim-Fabien/cac-stress-test/blob/main/docs/index.html) (download and open locally)
+- [Reproducible Python code and documentation](https://github.com/Tim-Fabien/cac-stress-test)
 
-### 🏗️ Data Platform & Engineering
-- **Snowflake Labs** → hands-on patterns for architecture, performance, security and governance
-- **dbt Analytics Template** → reusable analytics engineering project with testing and documentation
-- **Modern Data Stack Examples** → pipelines from ingestion to transformation and consumption
+The synthetic examples illustrate the method; they are not client results or a validated recommendation for your company.
 
-### 🤖 Applied AI
-- **AI Analytics Agent** → natural-language-to-SQL and governed data access experiments
-- **RAG / Enterprise AI Demo** → grounding LLM applications in organizational data
-- **AI Governance Patterns** → practical approaches for controlling AI access to enterprise data
+## How I approach a decision
 
-### 📊 Data Strategy
-- **Data Strategy Toolkit** → translating business problems into platform capabilities and delivery priorities
-- **Governance Playbook** → ownership, stewardship and decision models for federated organizations
-- **Marketing Measurement** → attribution, MMM, experimentation and incrementality examples
+| Stage | What I want to establish |
+| --- | --- |
+| Economics | Which customer, product or market creates contribution, and over what horizon? |
+| Decision | Who needs to decide what, by when, and what is the cost of being wrong? |
+| Evidence | Which data, assumptions, baselines and tests support the recommendation? |
+| Data product | Which definitions, owners, contracts and quality checks are needed? |
+| Architecture & AI | What is the simplest reliable implementation, and how should it be evaluated and governed? |
 
----
+## Experience behind the work
 
-## Experience behind the code
+Over 15 years in consumer tech, marketplaces and enterprise environments, including data leadership at **HelloFresh, FREE NOW and Oetker Digital**. My work has connected commercial steering with multidisciplinary data teams, platform modernization, data governance and reusable data products.
 
-I've led data and analytics initiatives across organizations including **HelloFresh, FREE NOW and Oetker Digital**.
+I work across customer and marketing analytics, LTV and measurement, analytics engineering and cloud data platforms, and the organizational and technical foundations for applied AI. The public demonstrations are my own learning and research work; production delivery in previous organizations was a team effort.
 
-Examples include:
+**Working toolkit:** Python · SQL · Snowflake · dbt · AWS · GCP · Databricks · AI evaluation
 
-- Leading data and analytics teams and portfolios across international organizations
-- Building governance models spanning multiple companies and business units
-- Modernizing marketing, CRM and analytics data pipelines
-- Connecting Snowflake, cloud infrastructure and analytics engineering with business use cases
-- Building experimentation, attribution, MMM and customer-lifecycle capabilities
-- Working across business, engineering, product and executive teams to turn ambiguous data problems into executable decisions
+## Deutsch
 
-I increasingly use GitHub to turn those patterns into **small, reusable implementations rather than slideware**.
+**Data & AI mit einem klaren wirtschaftlichen Ausgangspunkt.** Ich unterstütze Unternehmen dabei, Kundenwert, Marge und Investitionsentscheidungen besser zu verstehen und die dazu notwendigen Datenprodukte, Plattformen und KI-Kontrollen aufzubauen. Der Einstieg ist eine konkrete Geschäftsentscheidung; die technische Umsetzung gehört zur Lösung.
 
----
+## Let's discuss a decision
 
-## Current Lab
+If Marketing and Finance disagree on a number, a customer value forecast drives a budget decision, or an AI pilot needs a reliable release criterion, let's talk about the actual problem.
 
-I'm currently going deeper into:
+Bring the decision, the metric and the deadline. No customer data needed for an initial conversation.
 
-`Snowflake` · `dbt` · `Python` · `AWS` · `Data Engineering` · `LLM Applications` · `AI Governance`
-
-The goal isn't collecting technologies — it's understanding where they meaningfully improve how organizations build and operate data products.
-
----
-
-## Tech
-
-![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
-![Snowflake](https://img.shields.io/badge/-Snowflake-2b303a?style=flat&logo=snowflake)
-![dbt](https://img.shields.io/badge/-dbt-FF694B?style=flat&logo=dbt)
-![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat&logo=amazon)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat&logo=googlecloud)
-![Databricks](https://img.shields.io/badge/-Databricks-eb3c00?style=flat&logo=databricks)
-
----
-
-## Connect
-
-🔗 [LinkedIn](https://www.linkedin.com/in/timfabien/)
-
-GitHub is where I turn **data & AI strategy into things that can be inspected, tested and reused.**
+[Connect on LinkedIn](https://www.linkedin.com/in/timfabien/)
